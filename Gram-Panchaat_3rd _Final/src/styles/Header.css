@@ -1,0 +1,79 @@
+/* HEADER - ORIGINAL STYLES RETAINED */
+.top-header {
+  background: linear-gradient(90deg, var(--secondary), #fff);
+  border-bottom: 4px solid var(--primary);
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+.logo-img {
+  width: 70px;
+}
+
+/* PREMIUM MOBILE LANGUAGE SELECTOR - UPDATED */
+.btn-premium-lang {
+  background-color: var(--primary) !important; /* Themed background */
+  color: #ffffff !important; /* Pure white text */
+  border: none !important;
+  border-radius: 50px !important; /* Premium pill shape */
+  padding: 4px 12px !important; /* Small and compact */
+  font-size: 0.7rem !important; /* Small font size */
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); /* Soft professional shadow */
+  display: flex;
+  align-items: center;
+  transition: opacity 0.2s ease;
+}
+
+.btn-premium-lang:active {
+  opacity: 0.8;
+  transform: scale(0.96);
+}
+
+.btn-premium-lang::after {
+  margin-left: 6px;
+  border-top: 0.3em solid #fff; /* White arrow to match text */
+}
+
+/* REST OF ORIGINAL STYLES */
+.top-header .dropdown-menu {
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 120px;
+}
+.top-header .dropdown-item {
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+.top-header .dropdown-item:hover {
+  background: var(--secondary);
+  color: #000;
+}
+
+/* SIDEBAR - UNCHANGED */
+#sidebar {
+  position: fixed;
+  top: 0;
+  right: -280px;
+  width: 280px;
+  height: 100%;
+  background: var(--primary);
+  color: #fff;
+  padding: 20px;
+  transition: 0.3s;
+  z-index: 1040;
+  overflow-y: auto;
+}
+#sidebar.active {
+  right: 0;
+}
+#sidebar .close-btn {
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #fff;
+  margin-bottom: 20px;
+  display: inline-block;
+}

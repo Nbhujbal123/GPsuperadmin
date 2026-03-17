@@ -1,0 +1,31 @@
+.marquee {
+  background: var(--accent);
+  color: #fff;
+  padding: 6px;
+  overflow: hidden;
+  white-space: nowrap;
+  position: sticky;
+  top: 162px;
+  z-index: 1028;
+}
+
+.marquee-content {
+  display: inline-block;
+  animation: marquee-scroll 20s linear infinite;
+}
+
+@media (max-width: 768px) {
+  .marquee {
+    top: 111px;
+    width: 100vw;
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

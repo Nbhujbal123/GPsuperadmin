@@ -1,0 +1,244 @@
+:root {
+  --primary: #2e7d32;
+  --secondary: #f2f7c9;
+  --accent: #c62828;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+}
+
+/* SECTION */
+.section-title {
+  color: var(--primary);
+  font-weight: 700;
+  margin-bottom: 30px;
+  position: relative;
+}
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: var(--accent);
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+}
+
+/* CARDS */
+.info-card,
+.service-card,
+.notice-card,
+.contact-card {
+  border: none;
+  border-radius: 14px;
+  transition: 0.3s;
+  background: #fff;
+  min-height: 150px;
+}
+.info-card:hover,
+.service-card:hover,
+.notice-card:hover,
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* TAGLINE */
+.tagline {
+  background: var(--primary);
+  color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+/* BADGE */
+.badge-category {
+  background: var(--secondary);
+  color: #000;
+  font-size: 0.75rem;
+}
+
+/* FOOTER */
+footer {
+  background: var(--primary);
+  color: #fff;
+}
+footer a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+footer a:hover {
+  color: #fff;
+}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media (max-width: 991px) {
+  .navbar-nav {
+    display: none;
+  }
+  .navbar-toggler {
+    display: block;
+  }
+}
+@media (max-width: 767px) {
+  .carousel-item img {
+    object-fit: contain; /* Avoid cropping on mobile */
+    height: 250px; /* Adjust height for mobile */
+  }
+  .carousel-caption {
+    bottom: 5px; /* Move caption a bit down on mobile */
+  }
+}
+@media (max-width: 768px) {
+  .carousel-caption {
+    margin-top: 50px !important; /* Add margin to push it down */
+  }
+}
+
+/* LOGO SLIDER */
+.logo-slider {
+  overflow: hidden;
+  white-space: nowrap;
+  background: white; /* background color, change as needed */
+  padding: 20px 0;
+}
+
+.logo-slider .logos {
+  display: inline-block;
+  animation: scroll 20s linear infinite;
+}
+
+.logo-slider .logos img {
+  height: 80px; /* adjust logo size */
+  margin: 0 30px; /* spacing between logos */
+  vertical-align: middle;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Duplicate logos for seamless loop */
+.logo-slider .logos-inner {
+  display: inline-block;
+}
+
+.office-section {
+  padding: 60px 20px;
+  background: var(--secondary);
+}
+
+.office-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.office-card {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.office-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Profile Image */
+.profile-img {
+  width: 110px;
+  height: 110px;
+  margin: -80px auto 15px;
+  border-radius: 50%;
+  background: #fff;
+  padding: 5px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.profile-img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Text */
+.office-card h3 {
+  color: var(--primary);
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+.office-card .name {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.office-card .contact,
+.office-card .email {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Hover Accent */
+.office-card:hover h3 {
+  color: var(--accent);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .profile-img {
+    width: 90px;
+    height: 90px;
+    margin-top: -70px;
+  }
+}
+
+/* GALLERY */
+.gallery-section {
+  background: #fff;
+}
+
+.gallery-item {
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .gallery-item {
+    width: 100%;
+  }
+}

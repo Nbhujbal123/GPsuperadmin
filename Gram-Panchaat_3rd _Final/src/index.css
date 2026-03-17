@@ -1,0 +1,17 @@
+:root {
+  --primary:#2e7d32;
+  --secondary:#f2f7c9;
+  --accent:#c62828;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:#f4f6f8;
+  margin:0;
+}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media(max-width:991px){
+  .navbar-nav {display:none;}
+  .navbar-toggler {display:block;}
+}

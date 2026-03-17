@@ -1,0 +1,2 @@
+// @ts-nocheck
+[{"mongoose.connect(": "ongodb://localhost:27017/gram-panchayat", "useNewUrlParser": true, "useUnifiedTopology": true}, {}, [{"username": "admin", "password": "hashedAdmin", "siteCode": "gram-p"}, {"username": "panchayat", "password": "hashedPanchayat", "siteCode": "panchayat"}], {"console.error(": "rror setting up admin users:"}]

@@ -1,0 +1,742 @@
+{
+  "navbar": {
+    "home": "Home",
+    "aboutVillage": "About Village",
+    "services": "Services",
+    "schemes": "Schemes",
+    "notices": "Notices",
+    "contact": "Contact"
+  },
+  "footer": {
+    "title": "Gram Panchayat Tandgaon",
+    "description": "Official Government Portal for transparent and sustainable rural development.",
+    "quickLinks": "Quick Links",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "schemes": "Schemes",
+    "notices": "Notices",
+    "contactInfo": "Contact Info",
+    "phone": "022-12345678",
+    "email": "gp.tandgaon@gmail.com",
+    "hours": "9 AM – 5 PM Mon–Fri",
+    "address": "Address",
+    "addressText": "Gram Panchayat Office Tandgaon\nTaluka: Gondia\nDistrict: Gondia\nPin Code: 441601",
+    "copyright": "© 2025 Gram Panchayat Tandgaon. All rights reserved.",
+    "designed": "Designed for better governance and community service."
+  },
+  "home": {
+    "hero": {
+      "title": "Welcome to Gram Panchayat Tandgaon",
+      "subtitle": "Empowering Rural Communities Through Digital Governance",
+      "slide1": {
+        "title": "Welcome to Tandgaon",
+        "subtitle": "Working together for transparent and sustainable rural development."
+      },
+      "slide2": {
+        "title": "Empowered Village Community",
+        "subtitle": "Citizen participation for inclusive growth."
+      },
+      "slide3": {
+        "title": "Development & Progress",
+        "subtitle": "Building infrastructure and welfare schemes for all."
+      }
+    },
+    "about": {
+      "title": "About Gram Panchayat",
+      "description": "Gram Panchayat Tandgaon is committed to providing efficient and transparent governance to our rural community. We strive to implement sustainable development initiatives that improve the quality of life for all residents.",
+      "sectionTitle": "Know About Us",
+      "glanceTitle": "Tandgaon at a Glance",
+      "content1": "Tandgaon is a vibrant village located in Gondia district, Maharashtra. Known for its rich cultural heritage and agricultural prosperity, the village has been a model of rural development under the Gram Panchayat initiatives.",
+      "content1b": "The app functions as an integrated m-governance platform and designed and developed by National Informatics Centre (NIC) to empower rural communities by enhancing transparency, accountability, and citizen participation in Panchayat affairs. This initiative aligns with the government's commitment to strengthening local self-governance and achieving Sustainable Development Goals (SDGs) by 2030. The App is powered by e-Gram Swaraj & Other Portals of Ministry of Panchayati Raj (MoPR) & Ministries of Government of India (GoI).",
+      "content2": "Tandgaon boasts a population of approximately 5,000 residents, with agriculture as the primary occupation. The village has modern infrastructure including paved roads, clean water supply, and educational facilities. Recent developments include the implementation of solar-powered street lights and a community health center. The Gram Panchayat actively participates in various government schemes to uplift the socio-economic status of the villagers, ensuring inclusive growth and sustainable development.",
+      "learnMore": "Learn More",
+      "showLess": "Show Less"
+    },
+    "vision": {
+      "title": "Vision",
+      "content": "To transform Tandgaon into a self-reliant model village ensuring sustainable infrastructure, transparency, and inclusive development."
+    },
+    "mission": {
+      "title": "Mission",
+      "content": "Deliver efficient public services, implement government schemes effectively, and strengthen citizen participation in governance."
+    },
+    "tagline": "\"Together we live, together we grow!\"",
+    "headerTitle": "Gram Panchayat Tandgaon",
+    "headerSubtitle": "Official Government Portal",
+    "visionMission": {
+      "title": "Vision, Mission & Values",
+      "coreValues": {
+        "title": "Core Values",
+        "transparency": "Transparency",
+        "accountability": "Accountability",
+        "communityWelfare": "Community Welfare",
+        "sustainableGrowth": "Sustainable Growth"
+      }
+    },
+    "services": {
+      "title": "Our Services",
+      "citizenServicesTitle": "Citizen Services",
+      "agriculture": "Agriculture Support",
+      "education": "Education Services",
+      "health": "Health & Sanitation",
+      "infrastructure": "Infrastructure Development",
+      "finance": "Financial Services",
+      "social": "Social Welfare",
+      "cards": {
+        "roadDevelopment": {
+          "title": "Road Development",
+          "description": "Maintenance of village roads & connectivity."
+        },
+        "waterSupply": {
+          "title": "Water Supply",
+          "description": "Clean drinking water for all households."
+        },
+        "sanitation": {
+          "title": "Sanitation",
+          "description": "Cleanliness drives & waste management."
+        },
+        "certificates": {
+          "title": "Certificates",
+          "description": "Birth, death & residence certificates."
+        },
+        "welfareSchemes": {
+          "title": "Welfare Schemes",
+          "description": "Access to government benefits."
+        },
+        "healthPrograms": {
+          "title": "Health Programs",
+          "description": "Medical camps & awareness programs."
+        },
+        "educationSupport": {
+          "title": "Education Support",
+          "description": "School infrastructure & scholarships."
+        },
+        "grievanceCell": {
+          "title": "Grievance Cell",
+          "description": "Citizen complaints & resolutions."
+        }
+      }
+    },
+    "notices": {
+      "title": "Latest Notices",
+      "importantNoticesTitle": "Important Notices",
+      "noNotices": "No notices available at the moment.",
+      "noticesList": [
+        {
+          "title": "New Water Supply Project",
+          "description": "Improving drinking water availability across the village.",
+          "date": "20 Dec 2024",
+          "category": "Project"
+        },
+        {
+          "title": "Gram Sabha Meeting",
+          "description": "Public meeting held for development planning.",
+          "date": "18 Dec 2024",
+          "category": "Meeting"
+        },
+        {
+          "title": "Free Health Camp",
+          "description": "Medical check-up for all villagers.",
+          "date": "15 Dec 2024",
+          "category": "Event"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact Details",
+      "officeAddress": "Office Address",
+      "officeAddressText": "Gram Panchayat Office Tandgaon, Gondia – ",
+      "pinCode": "441601",
+      "phone": "Phone",
+      "phoneNumber": "022-12345678",
+      "email": "Email",
+      "emailAddress": "gp.tandgaon@gmail.com",
+      "workingHours": "Working Hours",
+      "workingHoursText": "{{start}} AM – {{end}} PM",
+      "workingDays": "Mon–Fri"
+    },
+    "marquee": "📢 Gram Sabha Meeting | New Water Supply Project | Free Health Camp | Government Scheme Registration Open |  Modern water pipelines and storage tanks | Housing and sanitation schemes"
+  },
+  "aboutVillage": {
+    "hero": {
+      "title": "About Our Village",
+      "subtitle": "Village Information & Administrative Details"
+    },
+    "history": {
+      "title": "History & Background",
+      "content1": "Tandgaon is a vibrant village located in Gondia district, Maharashtra. Known for its rich cultural heritage and agricultural prosperity, the village has been a model of rural development under the Gram Panchayat initiatives.",
+      "content2": "The app functions as an integrated m-governance platform and designed and developed by National Informatics Centre (NIC) to empower rural communities by enhancing transparency, accountability, and citizen participation in Panchayat affairs. This initiative aligns with the government's commitment to strengthening local self-governance and achieving Sustainable Development Goals (SDGs) by 2030."
+    },
+    "stats": {
+      "title": "Village Statistics",
+      "population": "Population",
+      "households": "Households",
+      "area": "Area",
+      "literacy": "Literacy Rate"
+    },
+    "wardDivision": {
+      "title": "Ward Division",
+      "ward1": "Ward 1: Central Area",
+      "ward2": "Ward 2: Eastern Zone",
+      "ward3": "Ward 3: Western Zone",
+      "ward4": "Ward 4: Northern Area",
+      "ward5": "Ward 5: Southern Zone"
+    },
+    "map": {
+      "title": "Village Boundary Map"
+    },
+    "officeBearers": {
+      "title": "Office Bearers",
+      "sarpanch": "Sarpanch",
+      "sarpanchName": "Mr. Rakesh Patil",
+      "sarpanchContact": "📞 +91 98765 43210",
+      "sarpanchEmail": "✉️ sarpanch@village.gov.in",
+      "deputySarpanch": "Deputy Sarpanch",
+      "deputySarpanchName": "Ms. Anita Deshmukh",
+      "deputySarpanchContact": "📞 +91 91234 56789",
+      "deputySarpanchEmail": "✉️ deputy@village.gov.in",
+      "gramSevak": "Gram Sevak",
+      "gramSevakName": "Mr. Rajesh Kumar",
+      "gramSevakContact": "📞 +91 99887 66554",
+      "gramSevakEmail": "✉️ gramsevak@village.gov.in",
+      "villageOfficer": "Village Administrative Officer",
+      "villageOfficerName": "Manjiri Patel",
+      "villageOfficerContact": "📞 +91 746586 97645",
+      "villageOfficerEmail": "✉️ officer@village.gov.in"
+    },
+    "wardMembers": {
+      "title": "Ward Members",
+      "ward1": "Ward 1: Central Area",
+      "ward1Name": "Mr. Amit Sharma",
+      "ward1Contact": "📞 +91 98765 12345",
+      "ward1Email": "✉️ ward1@village.gov.in",
+      "ward2": "Ward 2: Eastern Zone",
+      "ward2Name": "Ms. Priya Patel",
+      "ward2Contact": "📞 +91 98765 12346",
+      "ward2Email": "✉️ ward2@village.gov.in",
+      "ward3": "Ward 3: Western Zone",
+      "ward3Name": "Mr. Rajesh Kumar",
+      "ward3Contact": "📞 +91 98765 12347",
+      "ward3Email": "✉️ ward3@village.gov.in",
+      "ward4": "Ward 4: Northern Area",
+      "ward4Name": "Ms. Sunita Desai",
+      "ward4Contact": "📞 +91 98765 12348",
+      "ward4Email": "✉️ ward4@village.gov.in",
+      "ward5": "Ward 5: Southern Zone",
+      "ward5Name": "Mr. Vijay Singh",
+      "ward5Contact": "📞 +91 98765 12349",
+      "ward5Email": "✉️ ward5@village.gov.in"
+    },
+    "adminStructure": {
+      "title": "Administrative Structure",
+      "waterSanitation": "Water & Sanitation Committee",
+      "healthEducation": "Health & Education Committee",
+      "financePlanning": "Finance & Planning Committee",
+      "womenChild": "Women & Child Welfare Committee"
+    },
+    "infrastructure": {
+      "title": "Infrastructure & Amenities",
+      "facilitiesTitle": "Basic Facilities Available:",
+      "school": "Primary School / High School",
+      "anganwadi": "Anganwadi Centers",
+      "health": "Health Sub-Center / PHC",
+      "water": "Drinking Water Supply",
+      "roads": "Roads & Street Lighting",
+      "hall": "Community Hall",
+      "sanitation": "Sanitation Facilities",
+      "meetingTitle": "Gram Sabha Meeting",
+      "meetingDate": "📅 15 Jan 2026 | ⏰ 11:00 AM",
+      "meetingLocation": "📍 Panchayat Bhavan, Tandgaon",
+      "meetingAgenda": "📝 Agenda: Annual development plan and budget discussion",
+      "meetingNotice": "📄 Notice: [Download]"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "citizenServicesTitle": "Citizen Services",
+    "subtitle": "Comprehensive services for rural development and community welfare",
+    "agriculture": {
+      "title": "Agriculture Support",
+      "description": "Providing farmers with modern techniques, subsidies, and support for better crop yield."
+    },
+    "education": {
+      "title": "Education Services",
+      "description": "Ensuring quality education through schools, scholarships, and learning programs."
+    },
+    "health": {
+      "title": "Health & Sanitation",
+      "description": "Maintaining public health through medical facilities and sanitation initiatives."
+    },
+    "infrastructure": {
+      "title": "Infrastructure Development",
+      "description": "Building and maintaining roads, water supply, and public facilities."
+    },
+    "finance": {
+      "title": "Financial Services",
+      "description": "Providing financial assistance, loans, and banking services to residents."
+    },
+    "socialWelfare": {
+      "title": "Social Welfare",
+      "description": "Supporting vulnerable groups through welfare schemes and assistance programs."
+    },
+    "women": {
+      "title": "Women Empowerment",
+      "description": "Programs for women's development, skill training, and empowerment initiatives."
+    },
+    "page": {
+      "heroTitle": "Our Services",
+      "heroSubtitle": "Complete list of services provided by the Gram Panchayat",
+      "sectionTitle": "Our Services",
+      "descriptionTitle": "Description",
+      "waterSanitation": {
+        "title": "Water & Sanitation",
+        "description": "Ensuring clean drinking water, proper drainage, and maintenance of public sanitation facilities. Includes water supply schemes, sanitation drives, and awareness programs for hygiene.",
+        "processingTime": "Processing Time:",
+        "processingTimeValue": "5-7 days",
+        "fees": "Applicable Fees:",
+        "feesValue": "No fees",
+        "procedure": "Application Procedure:",
+        "procedureValue": "Submit request at panchayat office",
+        "forms": "Downloadable Forms:",
+        "formsLink": "Water Request Form (PDF)",
+        "online": "Online Application:",
+        "onlineLink": "Apply Online"
+      },
+      "healthMedical": {
+        "title": "Health & Medical Services",
+        "description": "Organizing health camps, vaccination drives, and preventive healthcare programs. Coordinating with local clinics and hospitals to provide affordable medical services to all residents.",
+        "processingTime": "Processing Time:",
+        "processingTimeValue": "As scheduled",
+        "fees": "Applicable Fees:",
+        "feesValue": "Free",
+        "procedure": "Application Procedure:",
+        "procedureValue": "Register at health camps",
+        "forms": "Downloadable Forms:",
+        "formsValue": "N/A",
+        "online": "Online Application:",
+        "onlineValue": "Not available"
+      },
+      "educationLiteracy": {
+        "title": "Education & Literacy",
+        "description": "Supporting primary and secondary education in the village, promoting adult literacy programs, scholarships for students, and organizing awareness campaigns for school enrollment.",
+        "processingTime": "Processing Time:",
+        "processingTimeValue": "7-10 days",
+        "fees": "Applicable Fees:",
+        "feesValue": "No fees",
+        "procedure": "Application Procedure:",
+        "procedureValue": "Apply at school or panchayat",
+        "forms": "Downloadable Forms:",
+        "formsLink": "Scholarship Form (DOC)",
+        "online": "Online Application:",
+        "onlineLink": "Apply Online"
+      },
+      "infrastructureDevelopment": {
+        "title": "Infrastructure & Development",
+        "description": "Maintenance and construction of roads, community halls, street lighting, and public buildings. Implementing government development schemes for the village.",
+        "processingTime": "Processing Time:",
+        "processingTimeValue": "10-15 days",
+        "fees": "Applicable Fees:",
+        "feesValue": "No fees",
+        "procedure": "Application Procedure:",
+        "procedureValue": "Submit proposal to panchayat",
+        "forms": "Downloadable Forms:",
+        "formsLink": "Development Request Form (PDF)",
+        "online": "Online Application:",
+        "onlineLink": "Apply Online"
+      },
+      "womenChildWelfare": {
+        "title": "Women & Child Welfare",
+        "description": "Empowering women through self-help groups, skill development programs, and health awareness campaigns. Supporting child welfare initiatives like nutrition programs, education, and early childhood care.",
+        "processingTime": "Processing Time:",
+        "processingTimeValue": "5-10 days",
+        "fees": "Applicable Fees:",
+        "feesValue": "No fees",
+        "procedure": "Application Procedure:",
+        "procedureValue": "Contact welfare officer",
+        "forms": "Downloadable Forms:",
+        "formsLink": "Welfare Application (PDF)",
+        "online": "Online Application:",
+        "onlineLink": "Apply Online"
+      },
+      "financePlanning": {
+        "title": "Finance & Planning",
+        "description": "Managing Panchayat funds, ensuring transparency in financial matters, and planning developmental projects. Providing villagers with information on government subsidies and financial assistance schemes.",
+        "processingTime": "Processing Time:",
+        "processingTimeValue": "7-14 days",
+        "fees": "Applicable Fees:",
+        "feesValue": "No fees",
+        "procedure": "Application Procedure:",
+        "procedureValue": "Submit financial request",
+        "forms": "Downloadable Forms:",
+        "formsLink": "Financial Aid Form (DOC)",
+        "online": "Online Application:",
+        "onlineLink": "Apply Online"
+      },
+      "agricultureLivelihood": {
+        "title": "Agriculture & Livelihood",
+        "description": "Supporting farmers with irrigation, seeds, and modern farming techniques. Promoting animal husbandry, fisheries, and small-scale rural enterprises to boost local economy.",
+        "processingTime": "Processing Time:",
+        "processingTimeValue": "5-10 days",
+        "fees": "Applicable Fees:",
+        "feesValue": "Minimal fees for materials",
+        "procedure": "Application Procedure:",
+        "procedureValue": "Apply at agriculture office",
+        "forms": "Downloadable Forms:",
+        "formsLink": "Agriculture Support Form (PDF)",
+        "online": "Online Application:",
+        "onlineLink": "Apply Online"
+      },
+      "socialWelfareCommunity": {
+        "title": "Social Welfare & Community Programs",
+        "description": "Organizing cultural events, community celebrations, and awareness drives on social issues. Promoting community engagement and participation in governance.",
+        "processingTime": "Processing Time:",
+        "processingTimeValue": "As scheduled",
+        "fees": "Applicable Fees:",
+        "feesValue": "No fees",
+        "procedure": "Application Procedure:",
+        "procedureValue": "Contact community coordinator",
+        "forms": "Downloadable Forms:",
+        "formsValue": "N/A",
+        "online": "Online Application:",
+        "onlineValue": "Not available"
+      },
+      "environmentalProtection": {
+        "title": "Environmental Protection",
+        "description": "Tree plantation drives, waste management initiatives, and water conservation programs. Educating villagers about sustainable practices and eco-friendly living.",
+        "processingTime": "Processing Time:",
+        "processingTimeValue": "Immediate",
+        "fees": "Applicable Fees:",
+        "feesValue": "No fees",
+        "procedure": "Application Procedure:",
+        "procedureValue": "Participate in programs",
+        "forms": "Downloadable Forms:",
+        "formsValue": "N/A",
+        "online": "Online Application:",
+        "onlineValue": "Not available"
+      },
+      "galleryTitle": "Services Gallery",
+      "gallery": {
+        "waterSanitation": {
+          "title": "Water & Sanitation",
+          "description": "Clean water supply and sanitation facilities"
+        },
+        "healthMedical": {
+          "title": "Health & Medical Services",
+          "description": "Medical camps and healthcare programs"
+        },
+        "educationLiteracy": {
+          "title": "Education & Literacy",
+          "description": "School support and literacy programs"
+        },
+        "infrastructureDevelopment": {
+          "title": "Infrastructure & Development",
+          "description": "Roads, buildings, and development projects"
+        },
+        "womenChildWelfare": {
+          "title": "Women & Child Welfare",
+          "description": "Empowerment and welfare programs"
+        },
+        "financePlanning": {
+          "title": "Finance & Planning",
+          "description": "Financial management and planning"
+        },
+        "agricultureLivelihood": {
+          "title": "Agriculture & Livelihood",
+          "description": "Farming support and livelihood programs"
+        },
+        "socialWelfareCommunity": {
+          "title": "Social Welfare & Community Programs",
+          "description": "Community events and social initiatives"
+        },
+        "environmentalProtection": {
+          "title": "Environmental Protection",
+          "description": "Tree plantation and eco-friendly programs"
+        }
+      }
+    }
+  },
+  "schemes": {
+    "title": "Government Schemes",
+    "subtitle": "Various schemes available for rural development and welfare",
+    "anganwadi": {
+      "title": "Anganwadi Scheme",
+      "description": "Early childhood care and education program for children under 6 years."
+    },
+    "drainage": {
+      "title": "Drainage System",
+      "description": "Improved drainage systems for better water management and flood control."
+    },
+    "communityHall": {
+      "title": "Community Hall",
+      "description": "Multi-purpose community halls for social gatherings and events."
+    },
+    "pipeline": {
+      "title": "Water Pipeline",
+      "description": "Safe drinking water supply through pipeline networks."
+    },
+    "road": {
+      "title": "Road Development",
+      "description": "Construction and maintenance of village roads and pathways."
+    },
+    "solar": {
+      "title": "Solar Lighting",
+      "description": "Solar-powered street lighting for energy-efficient illumination."
+    },
+    "page": {
+      "heroTitle": "Government Schemes",
+      "heroSubtitle": "Explore various government schemes and benefits available to villagers",
+      "projectsTitle": "List of Ongoing, Completed, and Planned Projects",
+      "ongoingTab": "Ongoing Projects",
+      "completedTab": "Completed Projects",
+      "plannedTab": "Planned Projects",
+      "projects": {
+        "ongoing": {
+          "roadConstruction": {
+            "title": "Road Construction - Ward 1",
+            "description": "Building 2km concrete road with drainage system.",
+            "status": "70% Complete"
+          },
+          "waterPipeline": {
+            "title": "Water Supply Pipeline",
+            "description": "Installing new water pipelines to improve supply.",
+            "status": "50% Complete"
+          },
+          "communityHall": {
+            "title": "Community Hall Renovation",
+            "description": "Upgrading the village community hall facilities.",
+            "status": "85% Complete"
+          }
+        },
+        "completed": {
+          "solarLights": {
+            "title": "Solar Street Lights Installation",
+            "description": "Installed 50 solar-powered street lights across the village.",
+            "status": "Completed"
+          },
+          "anganwadi": {
+            "title": "Anganwadi Center Construction",
+            "description": "Built new anganwadi center for early childhood education.",
+            "status": "Completed"
+          },
+          "drainage": {
+            "title": "Drainage System",
+            "description": "Constructed drainage system to prevent water logging.",
+            "status": "Completed"
+          }
+        },
+        "planned": {
+          "schoolUpgrade": {
+            "title": "School Infrastructure Upgrade",
+            "description": "Planning to add classrooms and modern facilities to the school.",
+            "status": "Planned"
+          },
+          "digitalVillage": {
+            "title": "Digital Village Initiative",
+            "description": "Implementing e-governance and digital literacy programs.",
+            "status": "Planned"
+          },
+          "greenVillage": {
+            "title": "Green Village Project",
+            "description": "Tree plantation and environmental conservation initiatives.",
+            "status": "Planned"
+          }
+        }
+      },
+      "availableSchemesTitle": "Available Schemes",
+      "schemes": {
+        "pmay": {
+          "title": "Pradhan Mantri Awas Yojana (PMAY)",
+          "description": "Housing scheme for rural and urban poor to provide affordable housing.",
+          "eligibility": "Eligibility:",
+          "eligibilityValue": "BPL families, no pucca house",
+          "benefits": "Benefits:",
+          "benefitsValue": "Financial assistance up to Rs. 1.2 lakh",
+          "application": "Application:",
+          "applicationValue": "Through panchayat or online portal",
+          "moreInfo": "More Info:",
+          "moreInfoLink": "View Details"
+        },
+        "swachhBharat": {
+          "title": "Swachh Bharat Mission (SBM)",
+          "description": "Clean India initiative for sanitation and waste management.",
+          "eligibility": "Eligibility:",
+          "eligibilityValue": "All rural households",
+          "benefits": "Benefits:",
+          "benefitsValue": "Toilet construction subsidy",
+          "application": "Application:",
+          "applicationValue": "At panchayat office",
+          "moreInfo": "More Info:",
+          "moreInfoLink": "View Details"
+        },
+        "mgnrega": {
+          "title": "MGNREGA",
+          "description": "Employment guarantee scheme providing 100 days of work.",
+          "eligibility": "Eligibility:",
+          "eligibilityValue": "Rural adults willing to work",
+          "benefits": "Benefits:",
+          "benefitsValue": "Minimum wage payment",
+          "application": "Application:",
+          "applicationValue": "Register at panchayat",
+          "moreInfo": "More Info:",
+          "moreInfoLink": "View Details"
+        },
+        "pmjdy": {
+          "title": "Pradhan Mantri Jan Dhan Yojana",
+          "description": "Financial inclusion scheme for bank accounts and insurance.",
+          "eligibility": "Eligibility:",
+          "eligibilityValue": "All citizens without bank account",
+          "benefits": "Benefits:",
+          "benefitsValue": "Zero balance account, insurance",
+          "application": "Application:",
+          "applicationValue": "At bank branches",
+          "moreInfo": "More Info:",
+          "moreInfoLink": "View Details"
+        },
+        "ayushman": {
+          "title": "Ayushman Bharat Yojana",
+          "description": "Health insurance scheme for secondary and tertiary care.",
+          "eligibility": "Eligibility:",
+          "eligibilityValue": "Families below poverty line",
+          "benefits": "Benefits:",
+          "benefitsValue": "Up to Rs. 5 lakh coverage",
+          "application": "Application:",
+          "applicationValue": "Through state health portal",
+          "moreInfo": "More Info:",
+          "moreInfoLink": "View Details"
+        },
+        "pmKisan": {
+          "title": "Pradhan Mantri Kisan Samman Nidhi",
+          "description": "Income support scheme for small and marginal farmers.",
+          "eligibility": "Eligibility:",
+          "eligibilityValue": "Farmers with up to 2 hectares land",
+          "benefits": "Benefits:",
+          "benefitsValue": "Rs. 6,000 per year",
+          "application": "Application:",
+          "applicationValue": "Online through PM-KISAN portal",
+          "moreInfo": "More Info:",
+          "moreInfoLink": "View Details"
+        }
+      },
+      "progressPhotosTitle": "Progress Photographs",
+      "progressPhotos": {
+        "roadConstruction": {
+          "title": "Road Construction - Ward 1",
+          "description": "Latest progress on concrete road laying"
+        },
+        "waterPipeline": {
+          "title": "Water Supply Pipeline",
+          "description": "Pipeline installation in progress"
+        },
+        "communityHall": {
+          "title": "Community Hall Upgrade",
+          "description": "Renovation work nearing completion"
+        },
+        "solarLights": {
+          "title": "Solar Street Lights",
+          "description": "Recently completed solar lighting project"
+        },
+        "anganwadi": {
+          "title": "Anganwadi Center",
+          "description": "New facility for early childhood education"
+        },
+        "drainage": {
+          "title": "Drainage System",
+          "description": "Completed drainage work to prevent flooding"
+        }
+      }
+    }
+  },
+  "notices": {
+    "title": "Notices & Announcements",
+    "subtitle": "Stay updated with latest notices and important announcements",
+    "noNotices": "No notices available at the moment.",
+    "page": {
+      "heroTitle": "Notices / News / Advertisements",
+      "heroSubtitle": "All official notices, news updates, and advertisements",
+      "sectionTitle": "Latest Notices",
+      "downloadPdf": "📄 Download PDF",
+      "notices": [
+        {
+          "date": "2025-01-20",
+          "title": "Gram Sabha Meeting Notice",
+          "description": "Annual Gram Sabha meeting scheduled for January 20, 2025. All villagers are requested to attend.",
+          "pdf": "#"
+        },
+        {
+          "date": "2025-01-18",
+          "title": "Water Supply Maintenance",
+          "description": "Scheduled maintenance of water supply system on January 18, 2025. Water may be unavailable for 4 hours.",
+          "pdf": "#"
+        },
+        {
+          "date": "2025-01-31",
+          "title": "Scholarship Application Deadline",
+          "description": "Last date for submitting scholarship applications for the academic year 2024-25 is January 31, 2025.",
+          "pdf": "#"
+        },
+        {
+          "date": "2025-01-12",
+          "title": "COVID-19 Vaccination Drive",
+          "description": "Free vaccination camp organized at the community hall on January 12, 2025.",
+          "pdf": "#"
+        },
+        {
+          "date": "2025-01-31",
+          "title": "Property Tax Payment Reminder",
+          "description": "Property tax for the current fiscal year is due by January 31, 2025. Pay online to avoid penalties.",
+          "pdf": "#"
+        },
+        {
+          "date": "2025-03-01",
+          "title": "New Road Construction Update",
+          "description": "Construction of Ward 1 road is progressing as per schedule. Expected completion by March 2025.",
+          "pdf": "#"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with Gram Panchayat Tandgaon",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message"
+    },
+    "info": {
+      "address": "Address",
+      "addressText": "Gram Panchayat Office Tandgaon\nTaluka: Gondia\nDistrict: Gondia\nPin Code: 441601",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Office Hours"
+    },
+    "page": {
+      "heroTitle": "Contact Us",
+      "heroSubtitle": "Get in touch with the Gram Panchayat for any queries or assistance",
+      "formTitle": "Send us a Message",
+      "formDescription": "Have questions about our services, schemes, or village development? Fill out the form below and we'll get back to you as soon as possible.",
+      "fullName": "Full Name *",
+      "emailAddress": "Email Address *",
+      "phoneNumber": "Phone Number",
+      "subject": "Subject *",
+      "message": "Message *",
+      "sendMessage": "Send Message",
+      "contactInfoTitle": "Contact Information",
+      "addressTitle": "Address",
+      "addressText": "Gram Panchayat Office\nTandgaon, Gondia District\nMaharashtra - 441601",
+      "phoneTitle": "Phone",
+      "phoneText": "+91 98765 43210\n+91 91234 56789",
+      "emailTitle": "Email",
+      "emailText": "info@tandgaonpanchayat.gov.in\nsupport@tandgaonpanchayat.gov.in",
+      "officeHoursTitle": "Office Hours",
+      "officeHoursText": "Monday - Saturday\n9:00 AM - 5:00 PM",
+      "thankYouMessage": "Thank you for your message. We will get back to you soon!"
+    }
+  },
+  "language": {
+    "english": "English",
+    "marathi": "मराठी"
+  }
+}

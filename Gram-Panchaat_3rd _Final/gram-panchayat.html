@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gram Panchayat Tandgaon</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+:root {
+  --primary:#2e7d32;
+  --secondary:#f2f7c9;
+  --accent:#c62828;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:#f4f6f8;
+  margin:0;
+}
+
+/* HEADER */
+.top-header {
+  background:linear-gradient(90deg,var(--secondary),#fff);
+  border-bottom:4px solid var(--primary);
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+.logo-img {width:70px}
+
+/* NAVBAR */
+.navbar {background:var(--primary); position: sticky; top: 56px; z-index:1029;}
+.nav-link {color:#fff!important;font-weight:500}
+.nav-link:hover {background:#1b5e20}
+
+/* SIDEBAR */
+#sidebar {
+  position: fixed;
+  top: 0;
+  right: -280px;
+  width: 280px;
+  height: 100%;
+  background: var(--primary);
+  color: #fff;
+  padding: 20px;
+  transition: 0.3s;
+  z-index: 1040;
+  overflow-y: auto;
+}
+#sidebar.active {right: 0;}
+#sidebar .close-btn {
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #fff;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+/* MARQUEE */
+.marquee {background:var(--accent);color:#fff;padding:6px}
+
+/* CAROUSEL */
+.carousel-item img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover; /* Full cover to fill the area properly */
+  background-color: #f4f6f8;
+}
+.carousel-caption {
+  background:rgba(0,0,0,0.6);
+  border-radius:6px;
+}
+
+/* SECTION */
+.section-title {
+  color:var(--primary);
+  font-weight:700;
+  margin-bottom:30px;
+  position:relative;
+}
+.section-title::after {
+  content:"";
+  width:60px;height:3px;
+  background:var(--accent);
+  position:absolute;
+  bottom:-8px;left:0;
+}
+
+/* CARDS */
+.info-card, .service-card, .notice-card, .contact-card {
+  border:none;
+  border-radius:14px;
+  transition:0.3s;
+  background:#fff;
+}
+.info-card:hover,
+.service-card:hover,
+.notice-card:hover,
+.contact-card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* TAGLINE */
+.tagline {
+  background:var(--primary);
+  color:#fff;
+  padding:25px;
+  border-radius:12px;
+  font-size:1.2rem;
+  text-align:center;
+}
+
+/* BADGE */
+.badge-category {
+  background:var(--secondary);
+  color:#000;
+  font-size:0.75rem;
+}
+
+/* FOOTER */
+footer {background:var(--primary);color:#fff}
+footer a {color: var(--secondary); text-decoration: none;}
+footer a:hover {color: #fff;}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media(max-width:991px){
+  .navbar-nav {display:none;}
+  .navbar-toggler {display:block;}
+}
+@media(max-width:767px){
+  .carousel-item img {
+    object-fit: contain; /* Avoid cropping on mobile */
+    height: 250px; /* Adjust height for mobile */
+  }
+  .carousel-caption {
+   
+    bottom: 5px; /* Move caption a bit down on mobile */
+  }
+}
+@media (max-width: 768px) {
+  .carousel-caption {
+    margin-top: 50px !important; /* Add margin to push it down */
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="top-header py-3">
+  <div class="container d-flex align-items-center gap-3 justify-content-between">
+    <div class="d-flex align-items-center gap-3">
+      <img src="image.png" class="logo-img">
+      <div>
+        <h4 class="mb-0 text-success fw-bold" data-en="Gram Panchayat Tandgaon" data-mr="ग्राम पंचायत टांडगाव">Gram Panchayat Tandgaon</h4>
+        <small data-en="Official Government Portal" data-mr="अधिकृत सरकारी पोर्टल">Official Government Portal</small>
+      </div>
+    </div>
+    <div class="d-flex gap-2">
+      <button class="btn btn-light" id="langToggle" data-en="मराठी" data-mr="English">मराठी</button>
+      <button class="btn btn-light d-lg-none" id="sidebarToggle">&#9776;</button>
+    </div>
+  </div>
+</div>
+
+<!-- SIDEBAR -->
+<div id="sidebar">
+  <span class="close-btn" id="sidebarClose">&times;</span>
+  <ul class="list-unstyled mt-3">
+    <li class="mb-2"><a href="#" class="text-white text-decoration-none" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a></li>
+    <li class="mb-2"><a href="#" class="text-white text-decoration-none" data-en="About Village" data-mr="गावाबद्दल">About Village</a></li>
+    <li class="mb-2"><a href="#" class="text-white text-decoration-none" data-en="Services" data-mr="सेवा">Services</a></li>
+    <li class="mb-2"><a href="#" class="text-white text-decoration-none" data-en="Schemes" data-mr="योजना">Schemes</a></li>
+    <li class="mb-2"><a href="#" class="text-white text-decoration-none" data-en="Notices" data-mr="सूचना">Notices</a></li>
+    <li class="mb-2"><a href="#" class="text-white text-decoration-none" data-en="Contact" data-mr="संपर्क">Contact</a></li>
+  </ul>
+</div>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-dark d-none d-lg-block">
+<div class="container">
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav mx-auto">
+<li class="nav-item"><a class="nav-link" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a></li>
+<li class="nav-item"><a class="nav-link" data-en="About Village" data-mr="गावाबद्दल">About Village</a></li>
+<li class="nav-item"><a class="nav-link" data-en="Services" data-mr="सेवा">Services</a></li>
+<li class="nav-item"><a class="nav-link" data-en="Schemes" data-mr="योजना">Schemes</a></li>
+<li class="nav-item"><a class="nav-link" data-en="Notices" data-mr="सूचना">Notices</a></li>
+<li class="nav-item"><a class="nav-link" data-en="Contact" data-mr="संपर्क">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- MARQUEE -->
+<div class="marquee">
+<marquee data-en="📢 Gram Sabha Meeting | New Water Supply Project | Free Health Camp | Government Scheme Registration Open" data-mr="📢 ग्राम सभा बैठक | नवीन पाणी पुरवठा प्रकल्प | मोफत आरोग्य शिबिर | सरकारी योजना नोंदणी खुली">📢 Gram Sabha Meeting | New Water Supply Project | Free Health Camp | Government Scheme Registration Open</marquee>
+</div>
+
+<!-- MAIN SLIDER -->
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="home1.jpeg" class="d-block w-100" alt="Slide 1">
+      <div class="carousel-caption">
+        <h4 data-en="Welcome to Tandgaon" data-mr="टांडगावमध्ये आपले स्वागत">Welcome to Tandgaon</h4>
+        <p data-en="Working together for transparent and sustainable rural development." data-mr="पारदर्शक आणि शाश्वत ग्रामीण विकासासाठी एकत्र काम करणे.">Working together for transparent and sustainable rural development.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="home2.jpeg" class="d-block w-100" alt="Slide 2">
+      <div class="carousel-caption">
+        <h4 data-en="Empowered Village Community" data-mr="सशक्त गाव समुदाय">Empowered Village Community</h4>
+        <p data-en="Citizen participation for inclusive growth." data-mr="समावेशक वाढीसाठी नागरिक सहभाग.">Citizen participation for inclusive growth.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="home3.jpeg" class="d-block w-100" alt="Slide 3">
+      <div class="carousel-caption">
+        <h4 data-en="Development & Progress" data-mr="विकास आणि प्रगती">Development & Progress</h4>
+        <p data-en="Building infrastructure and welfare schemes for all." data-mr="सर्वांसाठी पायाभूत सुविधा आणि कल्याणकारी योजना बांधणे.">Building infrastructure and welfare schemes for all.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- ABOUT US -->
+<section style="background: #f4f7e1; padding: 40px 0;">
+<div class="container my-5">
+<h3 class="section-title" data-en="Know About Us" data-mr="आमच्याबद्दल जाणून घ्या">Know About Us</h3>
+<h4 data-en="Tandgaon at a Glance" data-mr="टांडगाव एका दृष्टीक्षेपात">Tandgaon at a Glance</h4>
+<div class="row d-flex align-items-center">
+<div class="col-md-6">
+<img src="about-us.webp" class="img-fluid rounded" alt="Tandgaon Village">
+</div>
+<div class="col-md-6" style="text-align: justify;">
+<p data-en="Tandgaon is a vibrant village located in Gondia district, Maharashtra. Known for its rich cultural heritage and agricultural prosperity, the village has been a model of rural development under the Gram Panchayat initiatives.
+  <br>The app functions as an integrated m-governance platform and designed and developed by National Informatics Centre (NIC) to empower rural communities by enhancing transparency, accountability, and citizen participation in Panchayat affairs. This initiative aligns with the government’s commitment to strengthening local self-governance and achieving Sustainable Development Goals (SDGs) by 2030. The App is powered by e-Gram Swaraj & Other Portals of Ministry of Panchayati Raj (MoPR) & Ministries of Government of India (GoI)." data-mr="टांडगाव हे गोंदिया जिल्ह्यात स्थित एक जीवंत गाव आहे. त्याच्या समृद्ध सांस्कृतिक वारशासाठी आणि शेती समृद्धीसाठी प्रसिद्ध, गावाने ग्राम पंचायत उपक्रमांच्या अंतर्गत ग्रामीण विकासाचे एक आदर्श बनले आहे.
+  <br>अॅप एकात्मिक m-शासन प्लॅटफॉर्म म्हणून कार्य करते आणि राष्ट्रीय माहिती केंद्र (NIC) द्वारे तयार आणि विकसित केले आहे जेणेकरून ग्रामीण समुदायांना पंचायत व्यवहारांमध्ये पारदर्शकता, जबाबदारी आणि नागरिक सहभाग वाढवून सशक्त बनवले जाते. ही उपक्रम सरकारच्या स्थानिक स्वराज्य मजबूत करण्याच्या आणि २०३० पर्यंत शाश्वत विकास उद्दिष्टे (SDGs) साध्य करण्याच्या वचनबद्धतेसह संरेखित आहे. अॅप e-Gram Swaraj & Other Portals of Ministry of Panchayati Raj (MoPR) & Ministries of Government of India (GoI) द्वारे समर्थित आहे.">Tandgaon is a vibrant village located in Gondia district, Maharashtra. Known for its rich cultural heritage and agricultural prosperity, the village has been a model of rural development under the Gram Panchayat initiatives.
+  <br>The app functions as an integrated m-governance platform and designed and developed by National Informatics Centre (NIC) to empower rural communities by enhancing transparency, accountability, and citizen participation in Panchayat affairs. This initiative aligns with the government’s commitment to strengthening local self-governance and achieving Sustainable Development Goals (SDGs) by 2030. The App is powered by e-Gram Swaraj & Other Portals of Ministry of Panchayati Raj (MoPR) & Ministries of Government of India (GoI).
+</p>
+<p id="extra-content" style="display:none;" data-en="Tandgaon boasts a population of approximately 5,000 residents, with agriculture as the primary occupation. The village has modern infrastructure including paved roads, clean water supply, and educational facilities. Recent developments include the implementation of solar-powered street lights and a community health center. The Gram Panchayat actively participates in various government schemes to uplift the socio-economic status of the villagers, ensuring inclusive growth and sustainable development." data-mr="टांडगावमध्ये सुमारे ५,००० रहिवासी आहेत, ज्यांची मुख्य व्यवसाय शेती आहे. गावात आधुनिक पायाभूत सुविधा आहेत ज्यात पक्के रस्ते, स्वच्छ पाणी पुरवठा आणि शैक्षणिक सुविधा समाविष्ट आहेत. अलीकडील विकासात सौर-चालित रस्त्यांची प्रकाशयोजना आणि समुदायिक आरोग्य केंद्राचा समावेश आहे. ग्राम पंचायत विविध सरकारी योजनांमध्ये सक्रियपणे भाग घेते जेणेकरून गावकऱ्यांचा आर्थिक-सामाजिक दर्जा उंचावला जाईल, समावेशक वाढ आणि शाश्वत विकास सुनिश्चित केला जाईल.">Tandgaon boasts a population of approximately 5,000 residents, with agriculture as the primary occupation. The village has modern infrastructure including paved roads, clean water supply, and educational facilities. Recent developments include the implementation of solar-powered street lights and a community health center. The Gram Panchayat actively participates in various government schemes to uplift the socio-economic status of the villagers, ensuring inclusive growth and sustainable development.</p>
+<button id="learn-more-btn" class="btn btn-primary mt-3" data-en="Learn More" data-mr="अधिक जाणून घ्या">Learn More</button>
+<button id="show-less-btn" class="btn btn-secondary mt-3" style="display:none;" data-en="Show Less" data-mr="कमी दाखवा">Show Less</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- VISION MISSION -->
+<section class="container my-5">
+<h3 class="section-title" data-en="Vision, Mission & Values" data-mr="दृष्टी, मिशन आणि मूल्ये">Vision, Mission & Values</h3>
+<div class="row g-4">
+<div class="col-md-4">
+<div class="card info-card p-4 h-100">
+<h5 data-en="Vision" data-mr="दृष्टी">Vision</h5>
+<p data-en="To transform Tandgaon into a self-reliant model village ensuring sustainable infrastructure, transparency, and inclusive development." data-mr="टांडगावला एक स्वयंपूर्ण आदर्श गावात रूपांतरित करणे जे शाश्वत पायाभूत सुविधा, पारदर्शकता आणि समावेशक विकास सुनिश्चित करते.">To transform Tandgaon into a self-reliant model village ensuring sustainable infrastructure, transparency, and inclusive development.</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card info-card p-4 h-100">
+<h5 data-en="Mission" data-mr="मिशन">Mission</h5>
+<p data-en="Deliver efficient public services, implement government schemes effectively, and strengthen citizen participation in governance." data-mr="कार्यक्षम सार्वजनिक सेवा प्रदान करणे, सरकारी योजना प्रभावीपणे अंमलबजावणी करणे आणि शासनात नागरिक सहभाग मजबूत करणे.">Deliver efficient public services, implement government schemes effectively, and strengthen citizen participation in governance.</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card info-card p-4 h-100">
+<h5 data-en="Core Values" data-mr="मूलभूत मूल्ये">Core Values</h5>
+<ul class="mb-0">
+<li data-en="Transparency" data-mr="पारदर्शकता">Transparency</li>
+<li data-en="Accountability" data-mr="जबाबदारी">Accountability</li>
+<li data-en="Community Welfare" data-mr="समुदाय कल्याण">Community Welfare</li>
+<li data-en="Sustainable Growth" data-mr="शाश्वत वाढ">Sustainable Growth</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="tagline mt-4" data-en=""Together we live, together we grow!"" data-mr=""आम्ही एकत्र राहतो, एकत्र वाढतो!"">
+"Together we live, together we grow!"
+</div>
+</section>
+
+<!-- SERVICES CAROUSEL -->
+<section class="container my-5">
+<h3 class="section-title" data-en="Citizen Services" data-mr="नागरिक सेवा">Citizen Services</h3>
+
+<div id="serviceCarousel" class="carousel slide" data-bs-ride="carousel">
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<div class="row g-4">
+<div class="col-md-3"><div class="card service-card p-3 text-center"><h6 data-en="Road Development" data-mr="रस्ता विकास">Road Development</h6><p data-en="Maintenance of village roads & connectivity." data-mr="गावातील रस्त्यांची देखभाल आणि संपर्क.">Maintenance of village roads & connectivity.</p></div></div>
+<div class="col-md-3"><div class="card service-card p-3 text-center"><h6 data-en="Water Supply" data-mr="पाणी पुरवठा">Water Supply</h6><p data-en="Clean drinking water for all households." data-mr="सर्व कुटुंबांना स्वच्छ पिण्याचे पाणी.">Clean drinking water for all households.</p></div></div>
+<div class="col-md-3"><div class="card service-card p-3 text-center"><h6 data-en="Sanitation" data-mr="स्वच्छता">Sanitation</h6><p data-en="Cleanliness drives & waste management." data-mr="स्वच्छता मोहिमा आणि कचरा व्यवस्थापन.">Cleanliness drives & waste management.</p></div></div>
+<div class="col-md-3"><div class="card service-card p-3 text-center"><h6 data-en="Certificates" data-mr="प्रमाणपत्रे">Certificates</h6><p data-en="Birth, death & residence certificates." data-mr="जन्म, मृत्यू आणि निवास प्रमाणपत्रे.">Birth, death & residence certificates.</p></div></div>
+</div>
+</div>
+
+<div class="carousel-item">
+<div class="row g-4">
+<div class="col-md-3"><div class="card service-card p-3 text-center"><h6 data-en="Welfare Schemes" data-mr="कल्याणकारी योजना">Welfare Schemes</h6><p data-en="Access to government benefits." data-mr="सरकारी लाभांमध्ये प्रवेश.">Access to government benefits.</p></div></div>
+<div class="col-md-3"><div class="card service-card p-3 text-center"><h6 data-en="Health Programs" data-mr="आरोग्य कार्यक्रम">Health Programs</h6><p data-en="Medical camps & awareness programs." data-mr="वैद्यकीय शिबिरे आणि जागरूकता कार्यक्रम.">Medical camps & awareness programs.</p></div></div>
+<div class="col-md-3"><div class="card service-card p-3 text-center"><h6 data-en="Education Support" data-mr="शिक्षण समर्थन">Education Support</h6><p data-en="School infrastructure & scholarships." data-mr="शाळा पायाभूत सुविधा आणि शिष्यवृत्त्या.">School infrastructure & scholarships.</p></div></div>
+<div class="col-md-3"><div class="card service-card p-3 text-center"><h6 data-en="Grievance Cell" data-mr="तक्रार सेल">Grievance Cell</h6><p data-en="Citizen complaints & resolutions." data-mr="नागरिक तक्रारी आणि निराकरणे.">Citizen complaints & resolutions.</p></div></div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- NOTICES -->
+<section class="container my-5">
+<h3 class="section-title" data-en="Important Notices" data-mr="महत्वाच्या सूचना">Important Notices</h3>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card notice-card p-3">
+<span class="badge badge-category mb-2" data-en="Project | 20 Dec 2024" data-mr="प्रकल्प | २० डिसेंबर २०२४">Project | 20 Dec 2024</span>
+<h6 data-en="New Water Supply Project" data-mr="नवीन पाणी पुरवठा प्रकल्प">New Water Supply Project</h6>
+<p data-en="Improving drinking water availability across the village." data-mr="गावभर पिण्याच्या पाण्याची उपलब्धता सुधारणे.">Improving drinking water availability across the village.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card notice-card p-3">
+<span class="badge badge-category mb-2" data-en="Meeting | 18 Dec 2024" data-mr="बैठक | १८ डिसेंबर २०२४">Meeting | 18 Dec 2024</span>
+<h6 data-en="Gram Sabha Meeting" data-mr="ग्राम सभा बैठक">Gram Sabha Meeting</h6>
+<p data-en="Public meeting held for development planning." data-mr="विकास नियोजनासाठी आयोजित सार्वजनिक बैठक.">Public meeting held for development planning.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card notice-card p-3">
+<span class="badge badge-category mb-2" data-en="Event | 15 Dec 2024" data-mr="कार्यक्रम | १५ डिसेंबर २०२४">Event | 15 Dec 2024</span>
+<h6 data-en="Free Health Camp" data-mr="मोफत आरोग्य शिबिर">Free Health Camp</h6>
+<p data-en="Medical check-up for all villagers." data-mr="सर्व गावकऱ्यांसाठी वैद्यकीय तपासणी.">Medical check-up for all villagers.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="container my-5" id="contact-section">
+<h3 class="section-title" data-en="Contact Details" data-mr="संपर्क तपशील">Contact Details</h3>
+<div class="row g-4">
+<div class="col-md-3"><div class="card contact-card p-3"><h6 id="officeAddressLabel" data-en="Office Address" data-mr="कार्यालय पत्ता">Office Address</h6><p id="officeAddress" data-en="Gram Panchayat Office Tandgaon, Gondia – 441601" data-mr="ग्राम पंचायत कार्यालय टांडगाव, गोंदिया – ४४१६०१">Gram Panchayat Office Tandgaon, Gondia – 441601</p></div></div>
+<div class="col-md-3"><div class="card contact-card p-3"><h6 id="phoneLabel" data-en="Phone" data-mr="फोन">Phone</h6><p id="phone" data-en="022-12345678" data-mr="०२२-१२३४५६७८">022-12345678</p></div></div>
+<div class="col-md-3"><div class="card contact-card p-3"><h6 id="emailLabel" data-en="Email" data-mr="ईमेल">Email</h6><p id="email" data-en="gp.tandgaon@gmail.com" data-mr="gp.tandgaon@gmail.com">gp.tandgaon@gmail.com</p></div></div>
+<div class="col-md-3"><div class="card contact-card p-3"><h6 id="workingHoursLabel" data-en="Working Hours" data-mr="कार्यालयीन वेळा">Working Hours</h6><p id="workingHours" data-en="9 AM – 5 PM<br>Mon–Fri" data-mr="९ वाजे – ५ वाजे<br>सोमे ते शुक्रे">9 AM – 5 PM<br>Mon–Fri</p></div></div>
+</div>
+</section>
+
+
+
+
+<div class="logo-slider">
+  <div class="logos">
+    <div class="logos-inner">
+      <img src="logo1.jpeg" alt="Logo 1">
+      <img src="logo2.jpeg" alt="Logo 2">
+      <img src="logo3.jpeg" alt="Logo 3">
+      <img src="logo9.jpeg" alt="Logo 4">
+      <img src="logo5.jpeg" alt="Logo 5">
+      <img src="logo6.jpeg" alt="Logo 6">
+      <img src="logo7.jpeg" alt="Logo 7">
+      <img src="logo8.jpeg" alt="Logo 8">
+      <!-- <img src="logo9.jpeg" alt="Logo 9"> -->
+      <!-- Duplicate for seamless scroll -->
+      <img src="logo1.jpeg" alt="Logo 1">
+      <img src="logo2.jpeg" alt="Logo 2">
+      <img src="logo3.jpeg" alt="Logo 3">
+      <img src="logo9.jpeg" alt="Logo 4">
+      <img src="logo5.jpeg" alt="Logo 5">
+      <img src="logo6.jpeg" alt="Logo 6">
+      <img src="logo7.jpeg" alt="Logo 7">
+      <img src="logo8.jpeg" alt="Logo 8">
+      <!-- <img src="logo9.jpeg" alt="Logo 9"> -->
+    </div>
+  </div>
+</div>
+<style>
+  
+  .logo-slider {
+    overflow: hidden;
+    white-space: nowrap;
+    background: #f5f5f5; /* background color, change as needed */
+    padding: 20px 0;
+  }
+
+  .logo-slider .logos {
+    display: inline-block;
+    animation: scroll 20s linear infinite;
+  }
+
+  .logo-slider .logos img {
+    height: 80px; /* adjust logo size */
+    margin: 0 30px; /* spacing between logos */
+    vertical-align: middle;
+  }
+
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+  }
+
+  /* Duplicate logos for seamless loop */
+  .logo-slider .logos-inner {
+    display: inline-block;
+  }
+</style>
+
+<!-- FOOTER -->
+<footer style="background: var(--primary); color: #fff; padding: 40px 0 20px;">
+<div class="container">
+<div class="row">
+<div class="col-md-3 mb-4">
+<img src="image.png" class="logo-img mb-3" style="width: 70px;">
+<h5 data-en="Gram Panchayat Tandgaon" data-mr="ग्राम पंचायत टांडगाव">Gram Panchayat Tandgaon</h5>
+<p data-en="Official Government Portal for transparent and sustainable rural development." data-mr="ग्रामीण विकासासाठी पारदर्शक आणि शाश्वत शासनासाठी अधिकृत सरकारी पोर्टल.">Official Government Portal for transparent and sustainable rural development.</p>
+</div>
+<div class="col-md-3 mb-4">
+<h5 data-en="Quick Links" data-mr="द्रुत दुवे">Quick Links</h5>
+<ul class="list-unstyled">
+<li><a href="#" data-en="About Us" data-mr="आमच्याबद्दल">About Us</a></li>
+<li><a href="#" data-en="Services" data-mr="सेवा">Services</a></li>
+<li><a href="#" data-en="Schemes" data-mr="योजना">Schemes</a></li>
+<li><a href="#" data-en="Notices" data-mr="सूचना">Notices</a></li>
+</ul>
+</div>
+<div class="col-md-3 mb-4">
+<h5 id="contactInfoLabel" data-en="Contact Info" data-mr="संपर्क माहिती">Contact Info</h5>
+<p><i class="bi bi-telephone"></i> <span id="footerPhone" data-en="022-12345678" data-mr="०२२-१२३४५६७८">022-12345678</span></p>
+<p><i class="bi bi-envelope"></i> <span id="footerEmail" data-en="gp.tandgaon@gmail.com" data-mr="gp.tandgaon@gmail.com">gp.tandgaon@gmail.com</span></p>
+<p><i class="bi bi-clock"></i> <span id="footerHours" data-en="9 AM – 5 PM Mon–Fri" data-mr="सोमे ते शुक्रे ९ वाजे – ५ वाजे">9 AM – 5 PM Mon–Fri</span></p>
+</div>
+<div class="col-md-3 mb-4">
+<h5 id="addressLabel" data-en="Address" data-mr="पत्ता">Address</h5>
+<p id="footerAddress" data-en="Gram Panchayat Office Tandgaon<br>Taluka: Gondia<br>District: Gondia<br>Pin Code: 441601" data-mr="ग्राम पंचायत कार्यालय टांडगाव<br>तालुका: गोंदिया<br>जिल्हा: गोंदिया<br>पिन कोड: ४४१६०१">Gram Panchayat Office Tandgaon<br>
+Taluka: Gondia<br>
+District: Gondia<br>
+Pin Code: 441601</p>
+</div>
+</div>
+<hr style="border-color: rgba(255,255,255,0.3);">
+<div class="text-center">
+<p class="mb-1" data-en="© 2025 Gram Panchayat Tandgaon. All rights reserved." data-mr="© २०२५ ग्राम पंचायत टांडगाव. सर्व हक्क राखीव.">© 2025 Gram Panchayat Tandgaon. All rights reserved.</p>
+<small data-en="Designed for better governance and community service." data-mr="बेहतर शासन आणि समुदाय सेवा साठी डिझाइन केले.">Designed for better governance and community service.</small>
+</div>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// SIDEBAR TOGGLE
+const sidebar = document.getElementById('sidebar');
+const sidebarToggle = document.getElementById('sidebarToggle');
+const sidebarClose = document.getElementById('sidebarClose');
+
+sidebarToggle.addEventListener('click', () => sidebar.classList.add('active'));
+sidebarClose.addEventListener('click', () => sidebar.classList.remove('active'));
+
+// LEARN MORE TOGGLE
+const learnMoreBtn = document.getElementById('learn-more-btn');
+const showLessBtn = document.getElementById('show-less-btn');
+const extraContent = document.getElementById('extra-content');
+
+learnMoreBtn.addEventListener('click', () => {
+  extraContent.style.display = 'block';
+  learnMoreBtn.style.display = 'none';
+  showLessBtn.style.display = 'inline-block';
+});
+
+showLessBtn.addEventListener('click', () => {
+  extraContent.style.display = 'none';
+  learnMoreBtn.style.display = 'inline-block';
+  showLessBtn.style.display = 'none';
+});
+
+// LANGUAGE TOGGLE
+let isMarathi = false;
+document.getElementById('langToggle').addEventListener('click', () => {
+  isMarathi = !isMarathi;
+  const elements = document.querySelectorAll('[data-en]');
+  elements.forEach(el => {
+    if (isMarathi) {
+      el.innerHTML = el.dataset.mr;
+    } else {
+      el.innerHTML = el.dataset.en;
+    }
+  });
+  // Set button text
+  document.getElementById('langToggle').textContent = isMarathi ? 'English' : 'मराठी';
+});
+</script>
+</body>
+</html>

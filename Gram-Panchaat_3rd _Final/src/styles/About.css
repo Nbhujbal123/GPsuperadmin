@@ -1,0 +1,13 @@
+.section-title {
+  color:var(--primary);
+  font-weight:700;
+  margin-bottom:30px;
+  position:relative;
+}
+.section-title::after {
+  content:"";
+  width:60px;height:3px;
+  background:var(--accent);
+  position:absolute;
+  bottom:-8px;left:0;
+}

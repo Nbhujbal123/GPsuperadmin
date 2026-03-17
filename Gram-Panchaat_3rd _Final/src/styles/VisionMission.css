@@ -1,0 +1,22 @@
+.info-card, .service-card, .notice-card, .contact-card {
+  border:none;
+  border-radius:14px;
+  transition:0.3s;
+  background:#fff;
+}
+.info-card:hover,
+.service-card:hover,
+.notice-card:hover,
+.contact-card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.tagline {
+  background:var(--primary);
+  color:#fff;
+  padding:25px;
+  border-radius:12px;
+  font-size:1.2rem;
+  text-align:center;
+}

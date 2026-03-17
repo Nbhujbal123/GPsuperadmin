@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/static/css/main.724bf6ac.css",
+    "main.js": "/static/js/main.e4ce9ecc.js",
+    "static/media/service-gal-agri.png": "/static/media/service-gal-agri.b584e1986d76c8d02ea5.png",
+    "static/media/hero-sections-img.png": "/static/media/hero-sections-img.75d889de0138dd0b353b.png",
+    "static/media/service-gal-health.jpeg": "/static/media/service-gal-health.9b5754b0bb8ca8743fae.jpeg",
+    "static/media/service-gal-water.jpeg": "/static/media/service-gal-water.a1acaee9927bf91ebd17.jpeg",
+    "static/media/about-us.webp": "/static/media/about-us.523a2f84fa451f5f43c9.webp",
+    "static/media/service-gal-social-welfare.jpeg": "/static/media/service-gal-social-welfare.035efcacdf58dd2ec616.jpeg",
+    "static/media/service-gal-Social Welfare.jpeg": "/static/media/service-gal-Social Welfare.bc2eab88dea147733f8b.jpeg",
+    "static/media/fa-solid-900.woff2": "/static/media/fa-solid-900.8ae0d37556ff1e685de2.woff2",
+    "static/media/logo-nav.png": "/static/media/logo-nav.407ebd701fe527ba4f8c.png",
+    "static/media/fa-brands-400.woff2": "/static/media/fa-brands-400.1c5c7716b05754cb4eab.woff2",
+    "static/media/service-gal-education.jpeg": "/static/media/service-gal-education.041ed9f6bf2a3f482101.jpeg",
+    "static/media/service-gal-women.jpeg": "/static/media/service-gal-women.03d729832ea21926b7dd.jpeg",
+    "static/media/service-gal-infra.jpeg": "/static/media/service-gal-infra.69067303c487ad1f0c91.jpeg",
+    "static/media/service-gal-finance.jpeg": "/static/media/service-gal-finance.07be31920f1a4010db05.jpeg",
+    "static/media/fa-regular-400.woff2": "/static/media/fa-regular-400.6f05ca9ab7b5345dbc07.woff2",
+    "static/media/fa-v4compatibility.woff2": "/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
+    "index.html": "/index.html",
+    "main.724bf6ac.css.map": "/static/css/main.724bf6ac.css.map",
+    "main.e4ce9ecc.js.map": "/static/js/main.e4ce9ecc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.724bf6ac.css",
+    "static/js/main.e4ce9ecc.js"
+  ]
+}
